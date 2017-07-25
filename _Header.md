@@ -26,7 +26,8 @@
 [who is this app targeting?]
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user, I want to be able to post photos to my PhotoBank, so my friends can see them.
+As a power user, when I wake up in the morning I want to be able to send a selfie in which I make a pouty face, to all 75 of my friends and relatives.
 
 [Back to top ^](#)
 
@@ -35,23 +36,45 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+ Log in/Sign
+ Album page with photos of your relatives and friends appears.
+ Home
+ Find Friends
+ Upload image, take photo.
+
+
+
+
 
 #### External services
 * [list which APIs or external services will your app use?]
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+Main
+Home
+Login
+Launch
+
+
 * View Controllers
-  * [list all view controllers you will need]
+  LoginViewController
+ CreateUsernameViewController
+ HomeViewController
+MainTabBarController
+FindFriendsViewController
+
+
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Firebase data models your app will need]
+Firebase Authentication
+Firebase Storage
+Firebase Database
 
 [Back to top ^](#)
+
 
 ---
 
